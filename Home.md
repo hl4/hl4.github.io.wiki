@@ -1,5 +1,5 @@
-* [adm-zip.js](#a1)
-  * [constructor(filePath)](#a2)
+* [[adm-zip.js|a1]]
+  * [[constructor(filePath)|]]
   * [getEntries()](#a3)
   * [getEntry(name)](#a4)
   * [readFile(entry)](#a5)
@@ -20,7 +20,9 @@
   * [writeZip(targetFileName)](#a20)
   * [toBuffer(onSuccess, onFail, onItemStart,onItemEnd)](#a21)
 
-<a name="wiki-a1" />
+
+# ADM-ZIP
+
 ADM-ZIP is the main and the only class that should be used. It provides almost all methods required for you to use with a zip archive.
 
 ```javascript
@@ -28,7 +30,9 @@ var Zip = require("adm-zip");
 ```
 
 <a name="wiki-a2" />
-#### [ADM-ZIP] constructor(String filePath = '')
+
+## constructor(String filePath = '')
+
 The class constructor can have one or no arguments specified.
 If a argument of type String is provided, the class will try to read the file at ``filePath`` and parse it as a zip.
 
